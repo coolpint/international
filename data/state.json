@@ -4,147 +4,147 @@
   "collection_health": {
     "adb_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "aiib_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "bis_press_releases": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "cisa_north_korea_cyber_advisories": {
-      "delivered_signature": "f79eba6f40cffbe0470a4d063098c5f36376a37bf3dea060c65ca80520fea726",
+      "delivered_signature": "4508e8c31f99d595e3c72ada2737c624e1630622c689c0ce849019a7c928f79c",
       "last_notified_channel": "slack",
-      "observed_at": "2026-11-30T19:50:53Z",
-      "observed_signature": "f79eba6f40cffbe0470a4d063098c5f36376a37bf3dea060c65ca80520fea726",
-      "status": "error"
+      "observed_at": "2026-12-01T11:21:53Z",
+      "observed_signature": "4508e8c31f99d595e3c72ada2737c624e1630622c689c0ce849019a7c928f79c",
+      "status": "partial"
     },
     "csis_korea_chair": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "filtered"
     },
     "doj_press_releases": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "ecb_press": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "eib_press_releases": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "fbi_national_press_releases": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "ilo_newsroom": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "rusi_publications": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "sipri_publications": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "thirty_eight_north": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "treasury_press_releases": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "un_meetings_coverage": {
       "delivered_signature": "3ff8432cbdc684543ee6a6e6cc2f950fda76767b465183a09c98c986addcdc0a",
       "last_notified_channel": "slack",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "3ff8432cbdc684543ee6a6e6cc2f950fda76767b465183a09c98c986addcdc0a",
       "status": "partial"
     },
     "un_news_latest": {
-      "delivered_signature": "70a2f573a2304d191603671f77b69fd0e8aae7f462a4ad3b11bfcdde58a7cae4",
+      "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-11-30T19:50:53Z",
-      "observed_signature": "70a2f573a2304d191603671f77b69fd0e8aae7f462a4ad3b11bfcdde58a7cae4",
-      "status": "partial"
+      "observed_at": "2026-12-01T11:21:53Z",
+      "observed_signature": "healthy",
+      "status": "ok"
     },
     "un_press_releases": {
-      "delivered_signature": "8f6393e08aa823988f9450ff823ebd085121ac2ed428746046f46a4566503d93",
+      "delivered_signature": "d203cc5f41577c83823348e0759bfac29010534ea23d4ff934c4dd5ef3b727f7",
       "last_notified_channel": "slack",
-      "observed_at": "2026-11-30T19:50:53Z",
-      "observed_signature": "8f6393e08aa823988f9450ff823ebd085121ac2ed428746046f46a4566503d93",
+      "observed_at": "2026-12-01T11:21:53Z",
+      "observed_signature": "d203cc5f41577c83823348e0759bfac29010534ea23d4ff934c4dd5ef3b727f7",
       "status": "partial"
     },
     "unctad_publications": {
       "delivered_signature": "599853e78618d145f1fa8e105fe355544b8efb97ea5cecad7f1d8887052e0ba4",
       "last_notified_channel": "slack",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "599853e78618d145f1fa8e105fe355544b8efb97ea5cecad7f1d8887052e0ba4",
       "status": "error"
     },
     "unrisd_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "unrisd_publications": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "ustr_press_releases": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "world_bank_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "wto_latest_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-11-30T19:50:53Z",
+      "observed_at": "2026-12-01T11:21:53Z",
       "observed_signature": "healthy",
       "status": "ok"
     }
@@ -1019,7 +1019,7 @@
       "last_notified_at": "2026-11-25T05:09:46Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "4b87e03f54f60644e582f1615ed572ac69ef8bb622d2f529d2a357f3a0725d53",
-      "last_seen_at": "2026-11-30T19:50:53Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "Republic of Korea",
         "Korea"
@@ -1039,7 +1039,7 @@
       "last_notified_at": "2026-11-26T17:26:25Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "de88880b2febdf95b48358e831feba51066d9787b0c4598836b1b63b44315f1a",
-      "last_seen_at": "2026-11-30T19:50:53Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "Republic of Korea",
         "Korea"
@@ -1266,7 +1266,7 @@
       "last_notified_at": "2026-11-25T05:09:46Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "647ccd5ba54cc6affdf75abfb2b199af6756cafa551952d713e0a48d1e0c3651",
-      "last_seen_at": "2026-11-30T19:50:53Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "Republic of Korea",
         "Korea"
@@ -1357,7 +1357,7 @@
       "first_seen_at": "2026-11-25T17:42:51Z",
       "last_event": "new",
       "last_notified_at": null,
-      "last_seen_at": "2026-11-30T19:50:53Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "Korea"
       ],
@@ -3250,7 +3250,7 @@
       "last_notified_at": "2026-10-29T02:00:18Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "19529d37a4fb5bf48e48c2b9786eb22d5f7fc6a12ca08d6eda40e0102a86fe2b",
-      "last_seen_at": "2026-11-30T19:50:53Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "North Korea",
         "South Korean",
@@ -3416,7 +3416,7 @@
       "last_notified_at": "2026-10-29T19:57:50Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "e7026d1a4408ceabc8fca4542b579b125d60206339d70dd97ab017bcf621dd31",
-      "last_seen_at": "2026-11-30T19:50:53Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "North Korea",
         "North Korean",
@@ -3552,7 +3552,7 @@
       "last_notified_at": "2026-11-03T14:45:28Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "320d6f542464dc2b69f67e07d1d8a0bd76b4546d8e8cf0df217f995b0351dc62",
-      "last_seen_at": "2026-11-30T19:50:53Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "North Korea",
         "South Korean",
@@ -3576,7 +3576,7 @@
       "last_notified_at": "2026-11-19T03:59:26Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "865fad8027430cb8cac41b4ff1cf5561fa474abfbc79708f71968ae77bb0f79a",
-      "last_seen_at": "2026-11-30T19:50:53Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "North Korea",
         "North Korean",
@@ -3599,7 +3599,7 @@
       "last_notified_at": "2026-11-05T02:58:01Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "617beb368db24ac8c23c92deb170a6ce50c232378e6a880608a96d65ae1cb936",
-      "last_seen_at": "2026-11-30T19:50:53Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "North Korean",
         "South Korea",
@@ -3623,7 +3623,7 @@
       "last_notified_at": "2026-11-23T18:52:10Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "b9f741f3b41021a7ab0dd1691e77c43db07bc3db50823f16553c44fada7e1b5e",
-      "last_seen_at": "2026-11-30T19:50:53Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "North Korean",
         "North Korea",
@@ -3646,7 +3646,7 @@
       "last_notified_at": "2026-11-11T02:23:43Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "604ab801dfdf61f1efc7e647c1e9803f20a08ecec046e8403d069caf204f9623",
-      "last_seen_at": "2026-11-30T19:50:53Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "North Korean",
         "North Korea",
@@ -3669,7 +3669,7 @@
       "last_notified_at": "2026-11-19T03:59:26Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "ac47b91375edda3e5faffff66674b3fcb9866d6c17fec8b74fd508d45ea9d350",
-      "last_seen_at": "2026-11-30T19:50:53Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "South Korea",
         "South Korean",
@@ -3750,7 +3750,7 @@
       "first_seen_at": "2026-11-10T15:18:44Z",
       "last_event": "new",
       "last_notified_at": null,
-      "last_seen_at": "2026-11-30T19:50:53Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "Korea"
       ],
@@ -3825,7 +3825,7 @@
     "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-207a": {
       "archive_reference": {
         "advisory_id": "AA24-207A",
-        "last_checked_at": "2026-11-30T03:51:14Z",
+        "last_checked_at": "2026-12-01T11:21:53Z",
         "published_at": "2024-07-25",
         "retrieval_url": "https://www.fbi.gov/file-repository/north-korea-cyber-group-conducts-global-espionage-campaign-to-advance-regimes-military-and-nuclear-programs-072524.pdf"
       },
@@ -3834,7 +3834,7 @@
       "first_seen_at": "2026-04-13T03:53:51Z",
       "last_event": "bootstrap",
       "last_notified_at": null,
-      "last_seen_at": "2026-11-30T03:51:14Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "North Korea",
         "South Korean",
@@ -5071,7 +5071,7 @@
       "last_event": "updated",
       "last_notified_at": "2026-10-20T12:23:35Z",
       "last_notified_hash": "160804131a51f5a8f6e4b69e44853eca4c14e1ef761f00c7cdfd83c3e173d572",
-      "last_seen_at": "2026-11-30T19:50:53Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "North Korean",
         "North Korea",
@@ -5270,6 +5270,27 @@
       "summary": "Nursing and Artificial Intelligence in the Republic of Korea\nSubject (relevant to topic/sector)\n2116\n2156\n3021\n6446\n3561\n3596\n3716\n6126\n3811\nippolitoneira@…\nTue, 04/21/2026 - 09:06\nWorking paper\nHealth and social services\nKorea, Republic of\nAsia\nEunJeong Cheon\nHee Rin Lee\n21 April 2026\nThis working paper explores how artificial intelligence is being introduced into nursing work in the Republic of Korea and what this means in practice. It highlights the gap between technological innovation and fr",
       "title": "Nursing and Artificial Intelligence in the Republic of Korea",
       "url": "https://www.ilo.org/publications/nursing-and-artificial-intelligence-republic-korea"
+    },
+    "https://www.ilo.org/resource/article/africa-and-asia-strengthen-cooperation-skills-tvet-and-lifelong-learning": {
+      "confidence": "high",
+      "content_hash": "1188d8508211851f8fc140e42eaf55584faca1a4d0ebb8f97c587529fd1309d3",
+      "first_seen_at": "2026-12-01T11:21:53Z",
+      "last_event": "new",
+      "last_notified_at": "2026-12-01T11:21:53Z",
+      "last_notified_channel": "slack",
+      "last_notified_hash": "1188d8508211851f8fc140e42eaf55584faca1a4d0ebb8f97c587529fd1309d3",
+      "last_seen_at": "2026-12-01T11:21:53Z",
+      "matched_terms": [
+        "Republic of Korea",
+        "Korea",
+        "Korean"
+      ],
+      "published_at": "2026-11-30T14:41:25+0000",
+      "source_id": "ilo_newsroom",
+      "source_label": "ILO Newsroom",
+      "summary": "An intercontinental exchange facilitated by the ILO’s Africa Skills Hub and KOREATECH explores opportunities for closer collaboration on vocational training, skills development and lifelong learning, building on existing partnerships and initiatives.",
+      "title": "Africa and Asia strengthen cooperation on skills, TVET and lifelong learning",
+      "url": "https://www.ilo.org/resource/article/africa-and-asia-strengthen-cooperation-skills-tvet-and-lifelong-learning"
     },
     "https://www.ilo.org/resource/article/awareness-action-enhanced-capacity-vietnamese-youth-decent-work-and-green": {
       "confidence": "high",
@@ -6571,7 +6592,7 @@
       "last_notified_at": "2026-11-30T19:50:53Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "0445006f61d1906a055d6b78a74338685adaf74e28d33193d7afbee77c98783f",
-      "last_seen_at": "2026-11-30T19:50:53Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "South Korean",
         "Korean"
@@ -6589,7 +6610,7 @@
       "first_seen_at": "2026-07-15T09:04:03Z",
       "last_event": "new",
       "last_notified_at": "2026-07-15T09:04:03Z",
-      "last_seen_at": "2026-11-30T19:50:53Z",
+      "last_seen_at": "2026-12-01T11:21:53Z",
       "matched_terms": [
         "Republic of Korea",
         "Seoul",
@@ -7128,6 +7149,26 @@
       "summary": "Uzbekistan reaffirmed its determination to complete its WTO accession process within 2026 at a meeting of the Working Party on the Accession of Uzbekistan on 27 and 28 July, soon after its last meeting in March. The head of Uzbekistan's delegation, Chief Negotiator Azizbek Urunov, stressed that maintaining a strong pace of engagement and addressing members' remaining concerns will be critical to bringing the accession process to a successful conclusion.",
       "title": "Uzbekistan reaffirms 2026 WTO accession goal, thanks members for continuing engagement",
       "url": "https://www.wto.org/english/news_e/news26_e/acc_27jul26_470_e.htm"
+    },
+    "https://www.wto.org/english/news_e/news26_e/agri_24nov26_571_e.htm": {
+      "confidence": "high",
+      "content_hash": "1f0e7bdb55f4909e3c143cde25da12e07daaf66344dd47c7651c9ef5993dbc6d",
+      "first_seen_at": "2026-12-01T11:21:53Z",
+      "last_event": "new",
+      "last_notified_at": "2026-12-01T11:21:53Z",
+      "last_notified_channel": "slack",
+      "last_notified_hash": "1f0e7bdb55f4909e3c143cde25da12e07daaf66344dd47c7651c9ef5993dbc6d",
+      "last_seen_at": "2026-12-01T11:21:53Z",
+      "matched_terms": [
+        "Republic of Korea",
+        "Korea"
+      ],
+      "published_at": "Tue, 24 Nov 2026 00:00:00 GMT",
+      "source_id": "wto_latest_news",
+      "source_label": "WTO Latest News",
+      "summary": "The WTO Committee on Agriculture met on 24-26 November to discuss matters raised regarding implementation of members' commitments and notifications submitted under their transparency obligations. Members reviewed the evolution of trade in agricultural products within the context of export subsidy commitments. They also considered actions undertaken in favour of least developed and net food-importing developing countries by following up on the Marrakesh Ministerial Decision to address these count",
+      "title": "Members review trade trends for farm products, agricultural policies, discuss food security",
+      "url": "https://www.wto.org/english/news_e/news26_e/agri_24nov26_571_e.htm"
     },
     "https://www.wto.org/english/news_e/news26_e/anti_27oct26_529_e.htm": {
       "confidence": "high",
