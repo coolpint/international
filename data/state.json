@@ -4,147 +4,147 @@
   "collection_health": {
     "adb_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "aiib_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "bis_press_releases": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "cisa_north_korea_cyber_advisories": {
-      "delivered_signature": "4508e8c31f99d595e3c72ada2737c624e1630622c689c0ce849019a7c928f79c",
+      "delivered_signature": "f79eba6f40cffbe0470a4d063098c5f36376a37bf3dea060c65ca80520fea726",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-02T12:46:38Z",
-      "observed_signature": "4508e8c31f99d595e3c72ada2737c624e1630622c689c0ce849019a7c928f79c",
-      "status": "partial"
+      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_signature": "f79eba6f40cffbe0470a4d063098c5f36376a37bf3dea060c65ca80520fea726",
+      "status": "error"
     },
     "csis_korea_chair": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
-      "status": "filtered"
+      "status": "ok"
     },
     "doj_press_releases": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "ecb_press": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "eib_press_releases": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "fbi_national_press_releases": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "ilo_newsroom": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "rusi_publications": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "sipri_publications": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "thirty_eight_north": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "treasury_press_releases": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "un_meetings_coverage": {
-      "delivered_signature": "7fb11dbc602198ea8e4e1c8d092d9aa6caca410c04366ced5bf095ba4b53e4bb",
+      "delivered_signature": "3ff8432cbdc684543ee6a6e6cc2f950fda76767b465183a09c98c986addcdc0a",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-02T12:46:38Z",
-      "observed_signature": "7fb11dbc602198ea8e4e1c8d092d9aa6caca410c04366ced5bf095ba4b53e4bb",
+      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_signature": "3ff8432cbdc684543ee6a6e6cc2f950fda76767b465183a09c98c986addcdc0a",
       "status": "partial"
     },
     "un_news_latest": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "un_press_releases": {
-      "delivered_signature": "d203cc5f41577c83823348e0759bfac29010534ea23d4ff934c4dd5ef3b727f7",
+      "delivered_signature": "8f6393e08aa823988f9450ff823ebd085121ac2ed428746046f46a4566503d93",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-02T12:46:38Z",
-      "observed_signature": "d203cc5f41577c83823348e0759bfac29010534ea23d4ff934c4dd5ef3b727f7",
+      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_signature": "8f6393e08aa823988f9450ff823ebd085121ac2ed428746046f46a4566503d93",
       "status": "partial"
     },
     "unctad_publications": {
       "delivered_signature": "599853e78618d145f1fa8e105fe355544b8efb97ea5cecad7f1d8887052e0ba4",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "599853e78618d145f1fa8e105fe355544b8efb97ea5cecad7f1d8887052e0ba4",
       "status": "error"
     },
     "unrisd_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "unrisd_publications": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "ustr_press_releases": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "world_bank_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "wto_latest_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-02T12:46:38Z",
+      "observed_at": "2026-12-03T16:58:49Z",
       "observed_signature": "healthy",
       "status": "ok"
     }
@@ -1019,7 +1019,7 @@
       "last_notified_at": "2026-11-25T05:09:46Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "4b87e03f54f60644e582f1615ed572ac69ef8bb622d2f529d2a357f3a0725d53",
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-03T16:58:49Z",
       "matched_terms": [
         "Republic of Korea",
         "Korea"
@@ -1266,7 +1266,7 @@
       "last_notified_at": "2026-11-25T05:09:46Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "647ccd5ba54cc6affdf75abfb2b199af6756cafa551952d713e0a48d1e0c3651",
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-03T16:58:49Z",
       "matched_terms": [
         "Republic of Korea",
         "Korea"
@@ -1357,7 +1357,7 @@
       "first_seen_at": "2026-11-25T17:42:51Z",
       "last_event": "new",
       "last_notified_at": null,
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-03T16:58:49Z",
       "matched_terms": [
         "Korea"
       ],
@@ -3552,7 +3552,7 @@
       "last_notified_at": "2026-11-03T14:45:28Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "320d6f542464dc2b69f67e07d1d8a0bd76b4546d8e8cf0df217f995b0351dc62",
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-03T16:58:49Z",
       "matched_terms": [
         "North Korea",
         "South Korean",
@@ -3576,7 +3576,7 @@
       "last_notified_at": "2026-11-19T03:59:26Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "865fad8027430cb8cac41b4ff1cf5561fa474abfbc79708f71968ae77bb0f79a",
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-03T16:58:49Z",
       "matched_terms": [
         "North Korea",
         "North Korean",
@@ -3599,7 +3599,7 @@
       "last_notified_at": "2026-11-05T02:58:01Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "617beb368db24ac8c23c92deb170a6ce50c232378e6a880608a96d65ae1cb936",
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-03T16:58:49Z",
       "matched_terms": [
         "North Korean",
         "South Korea",
@@ -3623,7 +3623,7 @@
       "last_notified_at": "2026-11-23T18:52:10Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "b9f741f3b41021a7ab0dd1691e77c43db07bc3db50823f16553c44fada7e1b5e",
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-03T16:58:49Z",
       "matched_terms": [
         "North Korean",
         "North Korea",
@@ -3646,7 +3646,7 @@
       "last_notified_at": "2026-11-11T02:23:43Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "604ab801dfdf61f1efc7e647c1e9803f20a08ecec046e8403d069caf204f9623",
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-03T16:58:49Z",
       "matched_terms": [
         "North Korean",
         "North Korea",
@@ -3669,7 +3669,7 @@
       "last_notified_at": "2026-11-19T03:59:26Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "ac47b91375edda3e5faffff66674b3fcb9866d6c17fec8b74fd508d45ea9d350",
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-03T16:58:49Z",
       "matched_terms": [
         "South Korea",
         "South Korean",
@@ -3688,6 +3688,31 @@
       "title": "The Two Koreas Need a ‘Good Divorce’",
       "url": "https://www.38north.org/2026/11/the-two-koreas-need-a-good-divorce/"
     },
+    "https://www.38north.org/2026/12/bridging-friendship-and-friction-the-strategic-complexities-of-north-korea-china-relations/": {
+      "confidence": "high",
+      "content_hash": "e25c1a459fc7b4114d35740d355b197b48be1a9bd8fe97a9cb505df1af4c7074",
+      "first_seen_at": "2026-12-03T16:58:49Z",
+      "last_event": "new",
+      "last_notified_at": "2026-12-03T16:58:49Z",
+      "last_notified_channel": "slack",
+      "last_notified_hash": "e25c1a459fc7b4114d35740d355b197b48be1a9bd8fe97a9cb505df1af4c7074",
+      "last_seen_at": "2026-12-03T16:58:49Z",
+      "matched_terms": [
+        "North Korea",
+        "North Korean",
+        "Korean Peninsula",
+        "Korea",
+        "Korean",
+        "Seoul",
+        "Pyongyang"
+      ],
+      "published_at": "Thu, 03 Dec 2026 16:04:42 +0000",
+      "source_id": "thirty_eight_north",
+      "source_label": "38 North",
+      "summary": "On December 1, 2026, North Korean leader Kim Jong Un boarded his Taeyangho train to Beijing, ...\nThe post\nBridging Friendship and Friction: The Strategic Complexities of North Korea-China Relations\nappeared first on\n38 North\n.",
+      "title": "Bridging Friendship and Friction: The Strategic Complexities of North Korea-China Relations",
+      "url": "https://www.38north.org/2026/12/bridging-friendship-and-friction-the-strategic-complexities-of-north-korea-china-relations/"
+    },
     "https://www.38north.org/2026/12/quick-take-kim-jong-un-doubles-down-on-north-koreas-nuclear-status-ahead-of-china-trip/": {
       "confidence": "high",
       "content_hash": "368ffba9d728beb7b3009de64b3dfd9369fdd133eb89787514a782969d5e7354",
@@ -3696,7 +3721,7 @@
       "last_notified_at": "2026-12-02T12:46:38Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "368ffba9d728beb7b3009de64b3dfd9369fdd133eb89787514a782969d5e7354",
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-03T16:58:49Z",
       "matched_terms": [
         "North Korea",
         "Republic of Korea",
@@ -3777,7 +3802,7 @@
       "first_seen_at": "2026-11-10T15:18:44Z",
       "last_event": "new",
       "last_notified_at": null,
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-03T16:58:49Z",
       "matched_terms": [
         "Korea"
       ],
@@ -4166,6 +4191,29 @@
       "summary": "One month into the Iran conflict, no noncombatant country has been hit harder than South Korea. The Lee government faces not just economic but political pressures as a result of the war.",
       "title": "The Impact of the Iran Conflict on South Korea: By the Numbers",
       "url": "https://www.csis.org/analysis/impact-iran-conflict-south-korea-numbers"
+    },
+    "https://www.csis.org/analysis/kim-jong-uns-state-visit-china-and-north-korea-together-again": {
+      "confidence": "high",
+      "content_hash": "3caa65964936c3272448dbc15eb7ed20e2b1f4713924b93c0497ea6761e40d12",
+      "first_seen_at": "2026-12-03T16:58:49Z",
+      "last_event": "new",
+      "last_notified_at": "2026-12-03T16:58:49Z",
+      "last_notified_channel": "slack",
+      "last_notified_hash": "3caa65964936c3272448dbc15eb7ed20e2b1f4713924b93c0497ea6761e40d12",
+      "last_seen_at": "2026-12-03T16:58:49Z",
+      "matched_terms": [
+        "North Korea",
+        "North Korean",
+        "Korea",
+        "Korean",
+        "Pyongyang"
+      ],
+      "published_at": "Thu, 03 Dec 2026 16:54:25 GMT",
+      "source_id": "csis_korea_chair",
+      "source_label": "CSIS Korea Chair",
+      "summary": "This week, Kim Jong-un arrived in Beijing on the first state visit to China of any North Korean leader since 1982, and neither side’s readout mentioned the nuclear issue. What was Xi hoping for? What was Kim hoping for? How should the United States respond?",
+      "title": "Kim Jong-un’s State Visit: China and North Korea, Together Again?",
+      "url": "https://www.csis.org/analysis/kim-jong-uns-state-visit-china-and-north-korea-together-again"
     },
     "https://www.csis.org/analysis/kims-second-byungjin-21-years-after-six-party-talks-agreement": {
       "confidence": "high",
@@ -5098,7 +5146,7 @@
       "last_event": "updated",
       "last_notified_at": "2026-10-20T12:23:35Z",
       "last_notified_hash": "160804131a51f5a8f6e4b69e44853eca4c14e1ef761f00c7cdfd83c3e173d572",
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-03T16:58:49Z",
       "matched_terms": [
         "North Korean",
         "North Korea",
@@ -5306,7 +5354,7 @@
       "last_notified_at": "2026-12-01T11:21:53Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "1188d8508211851f8fc140e42eaf55584faca1a4d0ebb8f97c587529fd1309d3",
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-03T16:58:49Z",
       "matched_terms": [
         "Republic of Korea",
         "Korea",
@@ -6619,7 +6667,7 @@
       "last_notified_at": "2026-11-30T19:50:53Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "0445006f61d1906a055d6b78a74338685adaf74e28d33193d7afbee77c98783f",
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-03T16:58:49Z",
       "matched_terms": [
         "South Korean",
         "Korean"
@@ -6637,7 +6685,7 @@
       "first_seen_at": "2026-07-15T09:04:03Z",
       "last_event": "new",
       "last_notified_at": "2026-07-15T09:04:03Z",
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-03T16:58:49Z",
       "matched_terms": [
         "Republic of Korea",
         "Seoul",
@@ -7185,7 +7233,7 @@
       "last_notified_at": "2026-12-02T12:46:38Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "1762138ebe1ac1adfcc6d6bd62392fb3ca16ec03512d531bb16e0db525f960a1",
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-03T16:58:49Z",
       "matched_terms": [
         "Republic of Korea",
         "Korea"
