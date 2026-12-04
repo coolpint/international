@@ -4,147 +4,147 @@
   "collection_health": {
     "adb_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "aiib_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "bis_press_releases": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "cisa_north_korea_cyber_advisories": {
       "delivered_signature": "f79eba6f40cffbe0470a4d063098c5f36376a37bf3dea060c65ca80520fea726",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "f79eba6f40cffbe0470a4d063098c5f36376a37bf3dea060c65ca80520fea726",
       "status": "error"
     },
     "csis_korea_chair": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "doj_press_releases": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "ecb_press": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "eib_press_releases": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "fbi_national_press_releases": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "ilo_newsroom": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "rusi_publications": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "sipri_publications": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "thirty_eight_north": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "treasury_press_releases": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "un_meetings_coverage": {
       "delivered_signature": "3ff8432cbdc684543ee6a6e6cc2f950fda76767b465183a09c98c986addcdc0a",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "3ff8432cbdc684543ee6a6e6cc2f950fda76767b465183a09c98c986addcdc0a",
       "status": "partial"
     },
     "un_news_latest": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "un_press_releases": {
-      "delivered_signature": "8f6393e08aa823988f9450ff823ebd085121ac2ed428746046f46a4566503d93",
+      "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-03T16:58:49Z",
-      "observed_signature": "8f6393e08aa823988f9450ff823ebd085121ac2ed428746046f46a4566503d93",
-      "status": "partial"
+      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_signature": "healthy",
+      "status": "ok"
     },
     "unctad_publications": {
-      "delivered_signature": "599853e78618d145f1fa8e105fe355544b8efb97ea5cecad7f1d8887052e0ba4",
+      "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-03T16:58:49Z",
-      "observed_signature": "599853e78618d145f1fa8e105fe355544b8efb97ea5cecad7f1d8887052e0ba4",
-      "status": "error"
+      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_signature": "healthy",
+      "status": "ok"
     },
     "unrisd_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "unrisd_publications": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "ustr_press_releases": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "world_bank_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "wto_latest_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-03T16:58:49Z",
+      "observed_at": "2026-12-04T11:22:15Z",
       "observed_signature": "healthy",
       "status": "ok"
     }
@@ -1019,7 +1019,7 @@
       "last_notified_at": "2026-11-25T05:09:46Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "4b87e03f54f60644e582f1615ed572ac69ef8bb622d2f529d2a357f3a0725d53",
-      "last_seen_at": "2026-12-03T16:58:49Z",
+      "last_seen_at": "2026-12-04T11:22:15Z",
       "matched_terms": [
         "Republic of Korea",
         "Korea"
@@ -1278,6 +1278,26 @@
       "title": "In Security Council, Microsoft Executive Warns AI-Assisted War Tactics, Narrowing Response Window Test Peace Efforts, as Speakers Urge Human Control",
       "url": "https://press.un.org/en/2026/sc16518.doc.htm"
     },
+    "https://press.un.org/en/2026/sc16524.doc.htm": {
+      "confidence": "high",
+      "content_hash": "f8f33ccc82f3bc166e3ac7b52ae5b7caaf76fc2cdea607186f1b808675282f75",
+      "first_seen_at": "2026-12-04T11:22:15Z",
+      "last_event": "new",
+      "last_notified_at": "2026-12-04T11:22:15Z",
+      "last_notified_channel": "slack",
+      "last_notified_hash": "f8f33ccc82f3bc166e3ac7b52ae5b7caaf76fc2cdea607186f1b808675282f75",
+      "last_seen_at": "2026-12-04T11:22:15Z",
+      "matched_terms": [
+        "Republic of Korea",
+        "Korea"
+      ],
+      "published_at": "2026-12-03T12:00:00Z",
+      "source_id": "un_meetings_coverage",
+      "source_label": "UN Meetings Coverage",
+      "summary": "As conflict and lawlessness choke vital waterways, civilian seafarers are being killed, injured, taken hostage and stranded at sea for months, the Security Council heard today, with speakers calling for an end to attacks on commercial shipping and urgent measures to protect the men and women who keep global trade afloat.",
+      "title": "As Conflict Involving Vital Waterways Expose Seafarers to Intolerable Risks, Speakers in Security Council Urge Protection Measures, Ending Attacks on Commercial Shipping",
+      "url": "https://press.un.org/en/2026/sc16524.doc.htm"
+    },
     "https://press.un.org/en/2026/sga2451.doc.htm": {
       "confidence": "high",
       "content_hash": "6cde9340469bca971ec9442fbdc5d6da8959723d5fd1a2b130ccf12a271f0f44",
@@ -1297,6 +1317,26 @@
       "summary": "United Nations Secretary-General António Guterres announced today the appointment of Gwi-Yeop Son of the Republic of Korea as Acting Executive Director of the United Nations Institute for Training and Research (UNITAR), to become Acting Executive Director of the United Nations Institute for Capability and Learning Innovation, following the United Nations General Assembly’s endorsement of the merger of the United Nations System Staff College into UNITAR, establishing the United Nations Institute ",
       "title": "Gwi-Yeop Son of Republic of Korea Appointed Acting Executive Director, UN Institute for Training and Research, to Become Institute for Capability, Learning Innovation",
       "url": "https://press.un.org/en/2026/sga2451.doc.htm"
+    },
+    "https://unctad.org/publication/global-trade-update-december-2026": {
+      "confidence": "high",
+      "content_hash": "3327bb65ddd330f2ea83a978aa899057f2f7aef490b2dc2e67129502c8d0c5d7",
+      "first_seen_at": "2026-12-04T11:22:15Z",
+      "last_event": "new",
+      "last_notified_at": "2026-12-04T11:22:15Z",
+      "last_notified_channel": "slack",
+      "last_notified_hash": "3327bb65ddd330f2ea83a978aa899057f2f7aef490b2dc2e67129502c8d0c5d7",
+      "last_seen_at": "2026-12-04T11:22:15Z",
+      "matched_terms": [
+        "Republic of Korea",
+        "Korea"
+      ],
+      "published_at": "2026-12-03",
+      "source_id": "unctad_publications",
+      "source_label": "UNCTAD Publications",
+      "summary": "Key points Global trade is expected to reach about $41 trillion in 2026, up more than $5 trillion from 2025.",
+      "title": "Global Trade Update (December 2026): Global trade set to reach another record amid concentrated growth and shifting trade patterns |",
+      "url": "https://unctad.org/publication/global-trade-update-december-2026"
     },
     "https://unctad.org/publication/global-trade-update-julyaugust-2026-global-trade-continues-expand-amid-rising-price": {
       "confidence": "high",
@@ -1357,7 +1397,7 @@
       "first_seen_at": "2026-11-25T17:42:51Z",
       "last_event": "new",
       "last_notified_at": null,
-      "last_seen_at": "2026-12-03T16:58:49Z",
+      "last_seen_at": "2026-12-04T11:22:15Z",
       "matched_terms": [
         "Korea"
       ],
@@ -3576,7 +3616,7 @@
       "last_notified_at": "2026-11-19T03:59:26Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "865fad8027430cb8cac41b4ff1cf5561fa474abfbc79708f71968ae77bb0f79a",
-      "last_seen_at": "2026-12-03T16:58:49Z",
+      "last_seen_at": "2026-12-04T11:22:15Z",
       "matched_terms": [
         "North Korea",
         "North Korean",
@@ -3599,7 +3639,7 @@
       "last_notified_at": "2026-11-05T02:58:01Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "617beb368db24ac8c23c92deb170a6ce50c232378e6a880608a96d65ae1cb936",
-      "last_seen_at": "2026-12-03T16:58:49Z",
+      "last_seen_at": "2026-12-04T11:22:15Z",
       "matched_terms": [
         "North Korean",
         "South Korea",
@@ -3623,7 +3663,7 @@
       "last_notified_at": "2026-11-23T18:52:10Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "b9f741f3b41021a7ab0dd1691e77c43db07bc3db50823f16553c44fada7e1b5e",
-      "last_seen_at": "2026-12-03T16:58:49Z",
+      "last_seen_at": "2026-12-04T11:22:15Z",
       "matched_terms": [
         "North Korean",
         "North Korea",
@@ -3646,7 +3686,7 @@
       "last_notified_at": "2026-11-11T02:23:43Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "604ab801dfdf61f1efc7e647c1e9803f20a08ecec046e8403d069caf204f9623",
-      "last_seen_at": "2026-12-03T16:58:49Z",
+      "last_seen_at": "2026-12-04T11:22:15Z",
       "matched_terms": [
         "North Korean",
         "North Korea",
@@ -3669,7 +3709,7 @@
       "last_notified_at": "2026-11-19T03:59:26Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "ac47b91375edda3e5faffff66674b3fcb9866d6c17fec8b74fd508d45ea9d350",
-      "last_seen_at": "2026-12-03T16:58:49Z",
+      "last_seen_at": "2026-12-04T11:22:15Z",
       "matched_terms": [
         "South Korea",
         "South Korean",
@@ -3696,7 +3736,7 @@
       "last_notified_at": "2026-12-03T16:58:49Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "e25c1a459fc7b4114d35740d355b197b48be1a9bd8fe97a9cb505df1af4c7074",
-      "last_seen_at": "2026-12-03T16:58:49Z",
+      "last_seen_at": "2026-12-04T11:22:15Z",
       "matched_terms": [
         "North Korea",
         "North Korean",
@@ -3713,6 +3753,29 @@
       "title": "Bridging Friendship and Friction: The Strategic Complexities of North Korea-China Relations",
       "url": "https://www.38north.org/2026/12/bridging-friendship-and-friction-the-strategic-complexities-of-north-korea-china-relations/"
     },
+    "https://www.38north.org/2026/12/north-korea-warms-up-to-china-but-broader-foreign-policy-alignment-remains-unclear/": {
+      "confidence": "high",
+      "content_hash": "f27021f55eac2ec3f1d571469bcca9f5a253bf3f8327fdde6fa5c3496f0ef420",
+      "first_seen_at": "2026-12-04T11:22:15Z",
+      "last_event": "new",
+      "last_notified_at": "2026-12-04T11:22:15Z",
+      "last_notified_channel": "slack",
+      "last_notified_hash": "f27021f55eac2ec3f1d571469bcca9f5a253bf3f8327fdde6fa5c3496f0ef420",
+      "last_seen_at": "2026-12-04T11:22:15Z",
+      "matched_terms": [
+        "North Korea",
+        "North Korean",
+        "Korea",
+        "Korean",
+        "Pyongyang"
+      ],
+      "published_at": "Thu, 03 Dec 2026 21:12:19 +0000",
+      "source_id": "thirty_eight_north",
+      "source_label": "38 North",
+      "summary": "Kim Jong Un’s state visit to China—reportedly the first for a North Korean leader since ...\nThe post\nNorth Korea Warms Up to China, but Broader Foreign Policy Alignment Remains Unclear\nappeared first on\n38 North\n.",
+      "title": "North Korea Warms Up to China, but Broader Foreign Policy Alignment Remains Unclear",
+      "url": "https://www.38north.org/2026/12/north-korea-warms-up-to-china-but-broader-foreign-policy-alignment-remains-unclear/"
+    },
     "https://www.38north.org/2026/12/quick-take-kim-jong-un-doubles-down-on-north-koreas-nuclear-status-ahead-of-china-trip/": {
       "confidence": "high",
       "content_hash": "368ffba9d728beb7b3009de64b3dfd9369fdd133eb89787514a782969d5e7354",
@@ -3721,7 +3784,7 @@
       "last_notified_at": "2026-12-02T12:46:38Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "368ffba9d728beb7b3009de64b3dfd9369fdd133eb89787514a782969d5e7354",
-      "last_seen_at": "2026-12-03T16:58:49Z",
+      "last_seen_at": "2026-12-04T11:22:15Z",
       "matched_terms": [
         "North Korea",
         "Republic of Korea",
@@ -3802,7 +3865,7 @@
       "first_seen_at": "2026-11-10T15:18:44Z",
       "last_event": "new",
       "last_notified_at": null,
-      "last_seen_at": "2026-12-03T16:58:49Z",
+      "last_seen_at": "2026-12-04T11:22:15Z",
       "matched_terms": [
         "Korea"
       ],
@@ -4200,7 +4263,7 @@
       "last_notified_at": "2026-12-03T16:58:49Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "3caa65964936c3272448dbc15eb7ed20e2b1f4713924b93c0497ea6761e40d12",
-      "last_seen_at": "2026-12-03T16:58:49Z",
+      "last_seen_at": "2026-12-04T11:22:15Z",
       "matched_terms": [
         "North Korea",
         "North Korean",
@@ -5146,7 +5209,7 @@
       "last_event": "updated",
       "last_notified_at": "2026-10-20T12:23:35Z",
       "last_notified_hash": "160804131a51f5a8f6e4b69e44853eca4c14e1ef761f00c7cdfd83c3e173d572",
-      "last_seen_at": "2026-12-03T16:58:49Z",
+      "last_seen_at": "2026-12-04T11:22:15Z",
       "matched_terms": [
         "North Korean",
         "North Korea",
@@ -6667,7 +6730,7 @@
       "last_notified_at": "2026-11-30T19:50:53Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "0445006f61d1906a055d6b78a74338685adaf74e28d33193d7afbee77c98783f",
-      "last_seen_at": "2026-12-03T16:58:49Z",
+      "last_seen_at": "2026-12-04T11:22:15Z",
       "matched_terms": [
         "South Korean",
         "Korean"
@@ -6685,7 +6748,7 @@
       "first_seen_at": "2026-07-15T09:04:03Z",
       "last_event": "new",
       "last_notified_at": "2026-07-15T09:04:03Z",
-      "last_seen_at": "2026-12-03T16:58:49Z",
+      "last_seen_at": "2026-12-04T11:22:15Z",
       "matched_terms": [
         "Republic of Korea",
         "Seoul",
@@ -7233,7 +7296,7 @@
       "last_notified_at": "2026-12-02T12:46:38Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "1762138ebe1ac1adfcc6d6bd62392fb3ca16ec03512d531bb16e0db525f960a1",
-      "last_seen_at": "2026-12-03T16:58:49Z",
+      "last_seen_at": "2026-12-04T11:22:15Z",
       "matched_terms": [
         "Republic of Korea",
         "Korea"
