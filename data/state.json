@@ -4,147 +4,147 @@
   "collection_health": {
     "adb_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "aiib_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "bis_press_releases": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "cisa_north_korea_cyber_advisories": {
       "delivered_signature": "f79eba6f40cffbe0470a4d063098c5f36376a37bf3dea060c65ca80520fea726",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "f79eba6f40cffbe0470a4d063098c5f36376a37bf3dea060c65ca80520fea726",
       "status": "error"
     },
     "csis_korea_chair": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "doj_press_releases": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "ecb_press": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "eib_press_releases": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "fbi_national_press_releases": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "ilo_newsroom": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "rusi_publications": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "sipri_publications": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "thirty_eight_north": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "treasury_press_releases": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "un_meetings_coverage": {
-      "delivered_signature": "3ff8432cbdc684543ee6a6e6cc2f950fda76767b465183a09c98c986addcdc0a",
+      "delivered_signature": "d203cc5f41577c83823348e0759bfac29010534ea23d4ff934c4dd5ef3b727f7",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-04T11:22:15Z",
-      "observed_signature": "3ff8432cbdc684543ee6a6e6cc2f950fda76767b465183a09c98c986addcdc0a",
+      "observed_at": "2026-12-04T22:15:13Z",
+      "observed_signature": "d203cc5f41577c83823348e0759bfac29010534ea23d4ff934c4dd5ef3b727f7",
       "status": "partial"
     },
     "un_news_latest": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "un_press_releases": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "unctad_publications": {
       "delivered_signature": "healthy",
       "last_notified_channel": "slack",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "unrisd_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "unrisd_publications": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "ustr_press_releases": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "world_bank_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     },
     "wto_latest_news": {
       "delivered_signature": "healthy",
-      "observed_at": "2026-12-04T11:22:15Z",
+      "observed_at": "2026-12-04T22:15:13Z",
       "observed_signature": "healthy",
       "status": "ok"
     }
@@ -851,6 +851,27 @@
       "title": "General Assembly Elects 5 Members to International Court of Justice after Three Voting Rounds",
       "url": "https://press.un.org/en/2026/ga12805.doc.htm"
     },
+    "https://press.un.org/en/2026/ga12813.doc.htm": {
+      "confidence": "high",
+      "content_hash": "884f6163ce3141595784c5c50e83e033d1985189bc7c5a164efca825e9c2d7ad",
+      "first_seen_at": "2026-12-04T22:15:13Z",
+      "last_event": "new",
+      "last_notified_at": "2026-12-04T22:15:13Z",
+      "last_notified_channel": "slack",
+      "last_notified_hash": "884f6163ce3141595784c5c50e83e033d1985189bc7c5a164efca825e9c2d7ad",
+      "last_seen_at": "2026-12-04T22:15:13Z",
+      "matched_terms": [
+        "Republic of Korea",
+        "Democratic People’s Republic of Korea",
+        "Korea"
+      ],
+      "published_at": "2026-12-03T12:00:00Z",
+      "source_id": "un_meetings_coverage",
+      "source_label": "UN Meetings Coverage",
+      "summary": "The General Assembly today adopted 70 resolutions and decisions from its First Committee (Disarmament and International Security), tackling issues from responsible State behaviour in cyberspace and the military use of artificial intelligence to chemical weapons compliance and nuclear disarmament.",
+      "title": "General Assembly Adopts 70 First Committee Texts, Many by Vote, as Consensus Remains Elusive",
+      "url": "https://press.un.org/en/2026/ga12813.doc.htm"
+    },
     "https://press.un.org/en/2026/gaab4523.doc.htm": {
       "confidence": "high",
       "content_hash": "423df1e4e27cea64fd2992864c35fac216a46e2fc2b293e001f4098e54ef353b",
@@ -1019,7 +1040,7 @@
       "last_notified_at": "2026-11-25T05:09:46Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "4b87e03f54f60644e582f1615ed572ac69ef8bb622d2f529d2a357f3a0725d53",
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "Republic of Korea",
         "Korea"
@@ -1039,7 +1060,7 @@
       "last_notified_at": "2026-11-26T17:26:25Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "de88880b2febdf95b48358e831feba51066d9787b0c4598836b1b63b44315f1a",
-      "last_seen_at": "2026-12-02T12:46:38Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "Republic of Korea",
         "Korea"
@@ -1286,7 +1307,7 @@
       "last_notified_at": "2026-12-04T11:22:15Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "f8f33ccc82f3bc166e3ac7b52ae5b7caaf76fc2cdea607186f1b808675282f75",
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "Republic of Korea",
         "Korea"
@@ -1326,7 +1347,7 @@
       "last_notified_at": "2026-12-04T11:22:15Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "3327bb65ddd330f2ea83a978aa899057f2f7aef490b2dc2e67129502c8d0c5d7",
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "Republic of Korea",
         "Korea"
@@ -1397,7 +1418,7 @@
       "first_seen_at": "2026-11-25T17:42:51Z",
       "last_event": "new",
       "last_notified_at": null,
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "Korea"
       ],
@@ -3616,7 +3637,7 @@
       "last_notified_at": "2026-11-19T03:59:26Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "865fad8027430cb8cac41b4ff1cf5561fa474abfbc79708f71968ae77bb0f79a",
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "North Korea",
         "North Korean",
@@ -3639,7 +3660,7 @@
       "last_notified_at": "2026-11-05T02:58:01Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "617beb368db24ac8c23c92deb170a6ce50c232378e6a880608a96d65ae1cb936",
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "North Korean",
         "South Korea",
@@ -3663,7 +3684,7 @@
       "last_notified_at": "2026-11-23T18:52:10Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "b9f741f3b41021a7ab0dd1691e77c43db07bc3db50823f16553c44fada7e1b5e",
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "North Korean",
         "North Korea",
@@ -3686,7 +3707,7 @@
       "last_notified_at": "2026-11-11T02:23:43Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "604ab801dfdf61f1efc7e647c1e9803f20a08ecec046e8403d069caf204f9623",
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "North Korean",
         "North Korea",
@@ -3709,7 +3730,7 @@
       "last_notified_at": "2026-11-19T03:59:26Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "ac47b91375edda3e5faffff66674b3fcb9866d6c17fec8b74fd508d45ea9d350",
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "South Korea",
         "South Korean",
@@ -3736,7 +3757,7 @@
       "last_notified_at": "2026-12-03T16:58:49Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "e25c1a459fc7b4114d35740d355b197b48be1a9bd8fe97a9cb505df1af4c7074",
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "North Korea",
         "North Korean",
@@ -3761,7 +3782,7 @@
       "last_notified_at": "2026-12-04T11:22:15Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "f27021f55eac2ec3f1d571469bcca9f5a253bf3f8327fdde6fa5c3496f0ef420",
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "North Korea",
         "North Korean",
@@ -3784,7 +3805,7 @@
       "last_notified_at": "2026-12-02T12:46:38Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "368ffba9d728beb7b3009de64b3dfd9369fdd133eb89787514a782969d5e7354",
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "North Korea",
         "Republic of Korea",
@@ -3865,7 +3886,7 @@
       "first_seen_at": "2026-11-10T15:18:44Z",
       "last_event": "new",
       "last_notified_at": null,
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "Korea"
       ],
@@ -4263,7 +4284,7 @@
       "last_notified_at": "2026-12-03T16:58:49Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "3caa65964936c3272448dbc15eb7ed20e2b1f4713924b93c0497ea6761e40d12",
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "North Korea",
         "North Korean",
@@ -5209,7 +5230,7 @@
       "last_event": "updated",
       "last_notified_at": "2026-10-20T12:23:35Z",
       "last_notified_hash": "160804131a51f5a8f6e4b69e44853eca4c14e1ef761f00c7cdfd83c3e173d572",
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "North Korean",
         "North Korea",
@@ -6730,7 +6751,7 @@
       "last_notified_at": "2026-11-30T19:50:53Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "0445006f61d1906a055d6b78a74338685adaf74e28d33193d7afbee77c98783f",
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "South Korean",
         "Korean"
@@ -6748,7 +6769,7 @@
       "first_seen_at": "2026-07-15T09:04:03Z",
       "last_event": "new",
       "last_notified_at": "2026-07-15T09:04:03Z",
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "Republic of Korea",
         "Seoul",
@@ -7296,7 +7317,7 @@
       "last_notified_at": "2026-12-02T12:46:38Z",
       "last_notified_channel": "slack",
       "last_notified_hash": "1762138ebe1ac1adfcc6d6bd62392fb3ca16ec03512d531bb16e0db525f960a1",
-      "last_seen_at": "2026-12-04T11:22:15Z",
+      "last_seen_at": "2026-12-04T22:15:13Z",
       "matched_terms": [
         "Republic of Korea",
         "Korea"
